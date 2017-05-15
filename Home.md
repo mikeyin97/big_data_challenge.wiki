@@ -1,4 +1,4 @@
-# Welcome to the big_data_challenge wiki!
+# Welcome to the Josh's big WIKI
 
 ## Useful sources
 
